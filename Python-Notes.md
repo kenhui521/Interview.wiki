@@ -9,10 +9,8 @@
 
 ### In & Outs
 * **input("Ask for input")
-* **Place Holder
-> **print("My name is Ken.")
-
-> **print("{} is {}.".format("My name", "Ken"))
+* **print("My name is Ken.")
+* **print("{} is {}.".format("My name", "Ken"))
 
 
 
