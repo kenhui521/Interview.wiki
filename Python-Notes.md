@@ -14,8 +14,12 @@ They are showing same result:
 * **print("My name is Ken.")**
 * **print("{} is {}.".format("My name", "Ken"))**
 
-* **int()** Integer
-* **float()** Float
+* **int()**
+> Integer
+
+* **float()**
+> Float
+
 
 
 
