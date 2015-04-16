@@ -10,7 +10,7 @@
 ### In & Outs
 * **input("Ask for input")**
 
-They are showing same result
+They are showing same result:
 * **print("My name is Ken.")**
 * **print("{} is {}.".format("My name", "Ken"))**
 
