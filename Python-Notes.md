@@ -8,9 +8,11 @@
 > Return a list of valid attributes for that object
 
 ### In & Outs
-* **input("Ask for input")
-* **print("My name is Ken.")
-* **print("{} is {}.".format("My name", "Ken"))
+* **input("Ask for input")**
+
+They are showing same result
+* **print("My name is Ken.")**
+* **print("{} is {}.".format("My name", "Ken"))**
 
 
 
