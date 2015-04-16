@@ -1,7 +1,7 @@
 # Basics
 * **print("String")**
 * **help()**
-> Looked up the string as the name of a module, function, class, method, keyword, or documentation topic
+> Return a detail help page
 
 * **dir()**
 > Return a list of valid attributes for that object
