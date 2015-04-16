@@ -11,7 +11,8 @@
 * **input("Ask for input")
 * Place Holder
 > **print("My name is {}.".format("Ken"))
-> **print("My name is Ken.")
+**print("My name is Ken.")
+
 
 ## enumerate
 enumerate takes a list and returns a list of tuples containing (index,item) for each item in the list
