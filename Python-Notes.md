@@ -9,9 +9,10 @@
 
 ### In & Outs
 * **input("Ask for input")
-* Place Holder
-> **print("My name is {}.".format("Ken"))
+* **Place Holder
 > **print("My name is Ken.")
+> **print("{} is {}.".format("My name", "Ken"))
+
 
 
 ## enumerate
