@@ -10,7 +10,7 @@
 ### In & Outs
 * **input("Ask for input")
 > **print("My name is Ken.")
-  **print("{} is {}.".format("My name", "Ken"))
+**print("{} is {}.".format("My name", "Ken"))
 
 
 
