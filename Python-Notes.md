@@ -22,11 +22,14 @@ They are showing same result:
 > Float
 
 * **try & except**
-`try:`
-    `our_num = int(user_num)`
-`except: `
-    `our_num = float(user_num)`
+> `try:`
+>     `our_num = int(user_num)`
+> `except: `
+>     `our_num = float(user_num)`
 
+* ** len()**
+* ** round()**
+* ** "string"[index]**
 * **
 `def python2round(num):`
     `if round(num + 1) - round(num) != 1:`
