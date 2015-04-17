@@ -21,8 +21,17 @@ They are showing same result:
 * **float()**
 > Float
 
+* **try & except**
+`try:`
+    `our_num = int(user_num)`
+`except: `
+    `our_num = float(user_num)`
 
-
+* **
+`def python2round(num):`
+    `if round(num + 1) - round(num) != 1:`
+        `return f + abs(num) / num * 0.5`
+    `return round(num)`
 
 ## enumerate
 enumerate takes a list and returns a list of tuples containing (index,item) for each item in the list
