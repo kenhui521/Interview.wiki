@@ -1,5 +1,5 @@
-# Basics
-### Introduction
+# A. Basics
+### 01 - Introduction
 * **print("String")**
 * **help()**
 > Return a detail help page
@@ -7,13 +7,14 @@
 * **dir()**
 > Return a list of valid attributes for that object
 
-### In & Outs
+### 02 - In & Outs
 * **input("Ask for input")**
 
 They are showing same result:
 * **print("My name is Ken.")**
 * **print("{} is {}.".format("My name", "Ken"))**
 
+### 03 - Things That Count
 * **int()**
 > Integer
 
